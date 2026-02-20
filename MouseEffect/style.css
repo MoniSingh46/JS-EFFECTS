@@ -1,0 +1,61 @@
+/* Div button css */
+.conainer-width {
+   width: 665px;
+} 
+.row {
+   display: flex;
+   flex-wrap: wrap;
+}
+.bg {
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   padding: 30px;
+}
+.col-md-6 {
+   width: 45%;
+   margin: 15px;
+}
+.ctext{
+   align-items: center;
+}
+ .btn{
+    background-color: rgb(182, 210, 241);
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    padding: 20px !important;
+ }
+
+ .cAlert ,.oWin ,.cWin, .cPrint{
+      padding: 10px; 
+      border-radius: 10px;     
+      border: none;
+   }
+
+      .cAlert{
+        background-color: rgb(88, 38, 228);
+        color: aliceblue;
+        box-shadow: 2px 3px 10px black;
+        }
+
+        .oWin{
+         background-color: rgb(66, 212, 212);
+         color: aliceblue;
+         box-shadow: 2px 3px 10px black;
+        }  
+        .cWin{
+         background-color: rgb(243, 158, 205);
+         color: aliceblue;
+         box-shadow: 2px 3px 10px black;
+       }
+        .cPrint{
+         background-color: rgb(182, 199, 29);
+         color: aliceblue;
+         box-shadow: 2px 3px 10px black;
+       }
+
+
+
+   
+ 
+

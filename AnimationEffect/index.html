@@ -1,0 +1,89 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="left-box">
+        <div class="left-button-box">
+          <button class="start-image " onclick="playImg()">start-image</button>
+          <button class="stop-image" onclick="stopImg()">stop-image</button>
+        </div>
+        <div class="left-button-box">
+          <button class="start-color" onclick="startColor()">start-color</button>
+          <button class="stop-color" onclick="stopColor()">stop-color</button>
+        </div>
+        <div class="left-button-box">
+          <button class="start-loader" onclick="startLoader()">start-loader</button>
+          <button class="stop-loader" onclick="stopLoader()">stop-loader</button>
+        </div>
+        <div class="left-button-box">
+          <button class="start-zoom" onclick="startZoom()">start-zoom</button>
+          <button class="stop-zoom" onclick="stopZoom()">stop-zoom</button>
+        </div>
+    </div>
+    <div class="right-box">
+      <div class="image-box">
+    
+      </div>
+      <div class="color-box ">
+      
+      </div>
+      <div class="loader-box">
+  
+        <div class="loader">
+          <div class="upcolor"></div>
+        </div>
+      </div>
+      <div class="zoom-box ">
+        <!-- <h1>Zoom Effect</h1> -->
+        <div class=" z-animation"></div>
+      </div>
+    </div>
+  </div>
+ 
+<script>
+
+  // start coding for imageslider//
+  let imageBox = document.querySelector('.image-box');  
+  function playImg() {   
+    imageBox.classList.add('images');    
+  }
+  const stopImg=()=>{
+    imageBox.classList.remove('images'); 
+  }
+//  start coding for COLORslider//
+ let  colorBox= document.querySelector('.color-box');
+ const startColor=()=>{
+  colorBox.classList.add('colors');
+ }
+ const stopColor=()=>{
+  colorBox.classList.remove('colors');
+ }
+
+ //start coding for loader
+ let loaderColorStart = document.querySelector('.upcolor');
+ const startLoader=()=>{
+  loaderColorStart.classList.add('loaderStart')
+ }
+ const stopLoader=()=>{
+  loaderColorStart.classList.remove('loaderStart')
+ }
+
+//start coding for ZOOM 
+let  zoomAnimation = document.querySelector('.z-animation');
+const startZoom=()=>{
+  zoomAnimation.classList.add('zoom');
+}
+const stopZoom=()=>{
+  zoomAnimation.classList.remove('zoom');
+}
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chaper 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- DOM -->
+
+    <div class="root">
+        <div class="solution">Questions solution</div>
+        <div class="container">
+            <div class="mydiv ">
+                <h4 class="text-center">Write a prorgam to find the addition of 5 and 20 with the help of function.</h4>
+                <div class="d-flex justify-content-center">
+                    <div><button class="btn" id="a1">Find result </button></div>
+                    <div><button class="btn results">result here</button></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="mydiv ">
+                <h4 class="text-center">Write a prorgam to convert 7+8 in string and print.</h4>
+                <div class="d-flex justify-content-center">
+                    <div><button class="btn" id="a2">Find result </button></div>
+                    <div><button class="btn results" id="a22">result here</button></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="mydiv ">
+                <h4 class="text-center">Write a prorgam to find the 12% of 1000.</h4>
+                <div class="d-flex justify-content-center">
+                    <div><button class="btn" id="a3">Find result </button></div>
+                    <div><button class="btn results" id="a31">result here</button></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="mydiv ">
+                <h4 class="text-center">Write a prorgam to find the division of 5 and 20 with the help of function.</h4>
+                <div class="d-flex justify-content-center">
+                    <div><button class="btn" id="a4">Find result </button></div>
+                    <div><button class="btn results" id="a41">result here</button></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="mydiv ">
+                <h4 class="text-center">Write a prorgam to find the solution of 5+8-2/8*5 .</h4>
+                <div class="d-flex justify-content-center">
+                    <div><button class="btn" id="a5">Find result </button></div>
+                    <div><button class="btn results" id="a51">result here</button></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="mydiv ">
+                <h4 class="text-center">Write a program to print the first character from your name .</h4>
+                <div class="d-flex justify-content-center">
+                    <div><button class="btn" id="a6">Find result </button></div>
+                    <div><button class="btn results" id="a61">result here</button></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="mydiv ">
+                <h4 class="text-center">Write a prorgam to find the solution of 4.8*7/1+2.3-6.6 .</h4>
+                <div class="d-flex justify-content-center">
+                    <div><button class="btn" id="a7">Find result </button></div>
+                    <div><button class="btn results" id="a71">result here</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+//    first question
+        const addition = (p, q) => {
+            var data = p + q
+            document.querySelector('.results').innerText = data;
+        }
+        document.querySelector('#a1').addEventListener('click', function () {
+            addition(5, 20)
+        })
+
+        //second question
+        var pString ="7+8";
+        const str=() => { 
+          
+            document.querySelector('#a22').innerText = pString;
+        }
+        document.querySelector('#a2').addEventListener('click' , function(){
+            str(pString);
+        })
+      
+        //third question
+  const percentage=() =>{
+
+    var perce =(12/100)*1000;
+     document.querySelector('#a31').innerText = perce;
+  }
+  document.querySelector('#a3').addEventListener('click' , function(){
+            percentage();
+        })
+
+       //Fourth question
+   
+       var divideResult;
+       const divide=()=>{
+       divideResult = 20/5;
+        document.querySelector('#a41').innerText= divideResult;
+       }
+       document.querySelector('#a4').addEventListener('click' , function(){
+        divide(divideResult);
+       })
+
+     //Fifth question
+     var equ= 5+8-2/8*5;
+     const equationSolve =()=>{      
+        equ =eval(5+8-2/8*5);       
+        document.querySelector('#a51').innerText= equ;
+     }
+     document.querySelector('#a5').addEventListener('click', function(){
+        equationSolve();
+     })
+     
+   //sixth question
+    var name="MoniSingh";
+    const charStrng=()=> {
+        const firstChar = name.charAt(0);        
+         document.querySelector('#a61').innerText=firstChar;
+    } 
+    document.querySelector('#a6').addEventListener('click',function(){
+        charStrng();
+    })
+  
+    //seventh question
+    var equ1 = 4.8*7/1+2.3-6.6;
+    const equSol=()=>{
+        equ1 = eval(4.8*7/1+2.3-6.6);
+        document.querySelector('#a71').innerText=equ1;
+    }
+    document.querySelector('#a7').addEventListener('click', function(){
+        equSol();
+    })
+
+
+
+    </script>
+    
+
+
+
+</body>
+
+</html>

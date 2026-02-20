@@ -1,0 +1,64 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="root">
+        <div class="head">Make Code Editor </div>
+        <div>
+        </div>
+        <div class="container">
+            <div class="code">
+                <div id="abc">
+                    <textarea id="cBox"><html lang="en"><head>
+                    <meta charset="UTF-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>Document</title></head>
+                <body> </body> </html></textarea>
+                </div>
+                <div class="t-box">Type code here</div>
+            </div>
+
+            <!-- run button -->
+            <div class="btn"><button>Run Code</button></div>
+
+            <!-- right box  or Result box       -->
+            <div class="code result">
+                  <div class="t-box ">
+                    <p id="ghi">Result window </p>
+                  </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- javascript code fetch datafrom html -->
+
+    <script>
+
+        let runBtn = document.querySelector('.btn');
+        let result = document.querySelector('.result');
+        var code = document.querySelector('#cBox');
+console.log(code.value);
+console.log(result);
+        runBtn.onclick = function () {  
+               
+           result.innerHTML= code.value;
+        }
+
+
+
+    </script>
+
+
+
+
+
+</body>
+
+</html>

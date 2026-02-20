@@ -1,0 +1,75 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ch-8 find your Reminder</title>
+    <style>
+      
+        .root{
+            text-align: center;
+                     
+        }
+        hr{
+            border:5px solid blueviolet;
+        }
+        .btn{
+            margin-top: 20px;
+            border: none;
+            font-size: 20px;
+            padding: 10px;
+            background: radial-gradient(white , pink);
+            border-radius: 15px;
+        }
+        .btn:focus{
+            background: linear-gradient(purple , white, purple);
+            color: rgb(17, 17, 17);
+            font-size: 15px;
+            font-family: sans-serif;
+          
+        }
+        input{
+            border: 2px solid rgb(70, 7, 153);
+        }
+        input:focus{
+            outline: none;            
+            background: rgb(215, 197, 250);
+            font-weight: bold;
+            border: none;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid rgb(70, 7, 153);
+
+        }
+        /* h3{
+            font-variant: small-caps;
+        } */
+    </style>
+</head>
+<body>
+    <div class="root">
+        <div class="head"><h2>FIND YOUR REMAINDER</h2></div>
+       <hr>
+       <h3 >your remainder is here = </h3>
+       <div class="input-box">
+        <input class="input1" type="text">
+        <input  class="input2" type="text">
+       </div>
+       <div  onclick="remainder()"> <button class="btn">GET REMAINDER</button></div>      
+    </div>
+    
+    <script>
+        // let input1= document.querySelector('input1');
+        // let input2= document.querySelector('input2');
+
+        let input = document.querySelectorAll('input');
+        let heading= document.querySelector('h3')
+       
+        const remainder=()=>{
+         let num= (input[0].value)/(input[1].value);
+         document.querySelector('h3').innerText= "your reminder is here =" +num;
+         heading.style.color= 'rgb(136, 15, 235)';
+         heading.style.fontSize='30px'         
+        }        
+    </script>
+</body>
+</html>

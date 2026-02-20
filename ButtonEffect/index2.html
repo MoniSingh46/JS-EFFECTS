@@ -1,0 +1,55 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>button effect</title>
+    <style>
+        body {
+            background-image: linear-gradient(to right, #56d6f3 0%, #508fe7 51%, #91e4f7 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-grad {
+            background-image: linear-gradient(to right, #000000 0%, #0f9b0f 51%, #000000 100%);
+            margin: 10px;
+            padding: 15px 45px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="btn-grad" onclick="mybtn()"></button>
+    <button class="btn-grad" onclick="myName()"></button>
+    <button class="btn-grad" onclick="myIs()"></button>
+    <button class="btn-grad" onclick="myShow()"></button>
+
+    <script>
+        let button = document.querySelectorAll('button')
+        const mybtn = () => {
+            button[0].innerText = "my";
+        }
+        const myName = () => {
+            button[1].innerText = "Name";
+        }
+        const myIs = () => {
+            button[2].innerText = "is";
+        }
+        const myShow = () => {
+            button[3].innerText = "MoniSingh";
+        }
+    </script>
+</body>
+
+</html>

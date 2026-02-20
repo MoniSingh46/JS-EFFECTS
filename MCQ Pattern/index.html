@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="root" id="grad1">
+        <div class="result root " id="reslt">Result is here !</div>
+        <div class="container">
+            <div class="f-div t-m ">
+                <h3>What is HTML?</h3>
+                <button class="ff-btn  mrg" onclick="right()">1. Hypertext Markup Language</button>
+                <button class="fs-btn  mrg" onclick=" wrong()" >2. Hypertext Making Language</button>
+            </div>           
+            <div class="s-div t-m">
+                <h3>JFC stands for?</h3>
+                <button class="ff-btn  mrg" onclick="right()" >1. Just for code</button>
+                <button class="fs-btn  mrg" onclick="wrong()">2.Just find coding</button>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="f-div t-m">
+                <h3>What is CSS?</h3>
+                <button class="ff-btn  mrg" onclick="right()">1. Cascading Style Sheets</button>
+                <button class="fs-btn  mrg" onclick=" wrong()" >2. Coding Styling Sheets</button>
+            </div>           
+            <div class="s-div t-m">
+                <h3>JS stands for?</h3>
+                <button class="ff-btn  mrg" onclick="right()" >1. Java script</button>
+                <button class="fs-btn  mrg" onclick="wrong()">2. JavaScript show</button>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="f-div t-m">
+                <h3>What is REACT JS?</h3>
+                <button class="ff-btn  mrg" onclick="right()">1. open-source JavaScript library</button>
+                <button class="fs-btn  mrg" onclick=" wrong()" >2. Programing Language</button>
+            </div>           
+            <div class="s-div t-m">
+                <h3>AJAX stands for?</h3>
+                <button class="ff-btn  mrg" onclick="right()" >1. Asynchronous JavaScript and XML</button>
+                <button class="fs-btn  mrg" onclick="wrong()">2. Asynchronous js library</button>
+            </div> 
+        </div>
+    </div>
+
+    <script>
+        var result = document.querySelector("#reslt");
+const right=()=>{
+    result.innerText = "your answer is right!";
+} 
+const wrong=()=>{
+    result.innerText = "your answer is wrong!";
+}
+    </script>
+   
+ 
+</body>
+</html>

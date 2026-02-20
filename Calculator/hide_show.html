@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #pic{
+            display: none;
+        }
+        #mybtn{
+            display: none;
+        }
+    </style>
+</head>
+<body>   
+    <img id="pic" src="image/img2.jpg">
+    <button id="btn"  onclick="show()">show</button>
+    <button id="mybtn" onclick="hide()">hide</button>
+   
+    <script>
+    function show(){
+      document.getElementById("pic").style.display="inline" 
+      document.getElementById("mybtn").style.display="flex"
+      document.getElementById("btn").style.display="none"
+    }
+    function hide(){
+        document.getElementById("pic").style.display="none"
+        document.getElementById("btn").style.display="flex"
+        document.getElementById("mybtn").style.display="none"
+    }    
+
+    </script>
+    
+</body>
+</html>
